@@ -1,0 +1,22 @@
+baseURL = "https://example.com/"
+languageCode = "en-gb"
+title = "Kelly Computers"
+theme = "kelly"
+
+[params]
+  tagline = "Dependable IT support and security for your business"
+  description = "Kelly Computers provides collaborative IT management, cybersecurity, tech support, compliance, networking and reliable backup."
+  email = "hello@example.com"
+
+[[menus.main]]
+  name = "Services"
+  url = "/#services"
+  weight = 1
+[[menus.main]]
+  name = "Why us"
+  url = "/#why"
+  weight = 2
+[[menus.main]]
+  name = "Contact"
+  url = "/#contact"
+  weight = 3

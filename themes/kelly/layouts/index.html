@@ -1,0 +1,45 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="container">
+    <p class="eyebrow">Managed IT &amp; security</p>
+    <h1>{{ site.Params.tagline }}</h1>
+    <p class="lead">{{ site.Params.description }}</p>
+    <div class="cta">
+      <a class="btn primary" href="#contact">Get in touch</a>
+      <a class="btn ghost" href="#services">Our services</a>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <div class="container">
+    <h2>Our services</h2>
+    <p class="sub">Everything your business needs to keep technology working, secure and backed up.</p>
+    <div class="grid">
+      {{ range site.Data.services }}
+      <article class="card">
+        <div class="icon">{{ .icon }}</div>
+        <h3>{{ .title }}</h3>
+        <p>{{ .text }}</p>
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section id="why" class="section alt">
+  <div class="container why">
+    <div><h3>Proactive</h3><p>We find and fix issues before they disrupt your work.</p></div>
+    <div><h3>Collaborative</h3><p>We act as an extension of your team, not a distant vendor.</p></div>
+    <div><h3>Reliable</h3><p>Monitored systems and tested backups you can count on.</p></div>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <div class="container">
+    <h2>Let's talk</h2>
+    <p class="sub">Tell us about your business and we'll show you how we can help.</p>
+    <a class="btn primary" href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+  </div>
+</section>
+{{ end }}
